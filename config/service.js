@@ -1,1 +1,1 @@
-window.baseURL = "https://5c7cdf70.r16.vip.cpolar.cn";
+window.baseURL = "https://3f6f639e.r16.vip.cpolar.cn";
